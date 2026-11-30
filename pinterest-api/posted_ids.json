@@ -533,5 +533,16 @@
     "image": "a-2026-11-30-advent.png",
     "media": "image",
     "posted_at": "2026-11-30T12:21:17+01:00"
+  },
+  {
+    "pin": "A-2026-11-30-well-rested",
+    "product": "Well Rested",
+    "link": "https://www.etsy.com/listing/4526636547",
+    "pinterest_pin_id": "1119003838704389102",
+    "scheduled_at": "2026-11-30T19:00:00",
+    "image": "a-2026-11-30-well-rested.png",
+    "media": "video",
+    "video": "a-2026-11-30-well-rested.mp4",
+    "posted_at": "2026-11-30T19:23:59+01:00"
   }
 ]
