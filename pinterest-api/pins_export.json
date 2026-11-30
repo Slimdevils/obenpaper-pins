@@ -1829,5 +1829,178 @@
       ]
     },
     "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-01-gaming-tracker",
+    "subject": "gaming-tracker",
+    "product": "Gaming Tracker",
+    "category": "hobbies",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/jKUYT",
+    "image_file": "a-2026-12-01-gaming-tracker.png",
+    "image_url": "",
+    "title": "Gaming Backlog Tracker Journal with Backlog Picker, Printable and Tablet",
+    "description": "Gaming Tracker is an undated game log, backlog and playtime journal for tablet, A4 and US Letter. Shown here: the backlog page and the backlog picker, where you roll a die or pick at random to choose what to play next. Instant download.",
+    "alt_text": "Two printable journal pages in cream and soft violet: a backlog list with columns for title, platform, why I want it and priority stars, and a backlog picker grid of thirty numbered boxes with space for what the dice chose.",
+    "scheduled_at": "2026-12-01T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Gaming Tracker · backlog",
+      "headline": "Let a die pick your next game",
+      "subline": "Tablet, A4 and US Letter",
+      "pages": [
+        "print/08.jpg",
+        "print/09.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-02-tool-compound-interest",
+    "subject": "tool-compound-interest",
+    "product": "Savings Growth Tool",
+    "category": "free_tools",
+    "guardrail": "tools",
+    "link": "https://obenpaper.com/tools/compound-interest",
+    "image_file": "a-2026-12-02-tool-compound-interest.png",
+    "image_url": "",
+    "title": "Free Savings Growth Calculator: What You Paid In and What Growth Added",
+    "description": "A free calculator for what savings grow into. Put in what you start with, what you add each month and how long you leave it; it shows what you paid in and what the growth added. Free in the browser, no sign-up.",
+    "alt_text": "A white card on a cream background titled 'Savings growth calculator', explaining that it shows what you paid in and what the growth added, with a badge reading 'Free, no sign-up'.",
+    "scheduled_at": "2026-12-02T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · savings",
+      "headline": "See what your savings grow into",
+      "subline": "Numbers only, in your browser",
+      "card_title": "Savings growth calculator",
+      "card_text": "Start amount, monthly top-up, how long. It shows what you paid in and what growth added.",
+      "badge": "Free, no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-03-well-noted",
+    "subject": "well-noted",
+    "product": "Well Noted",
+    "category": "self_care",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/xkSZr",
+    "image_file": "a-2026-12-03-well-noted.png",
+    "image_url": "",
+    "title": "Symptom Tracker Printable with Daily Check-In and Symptom Log, Undated",
+    "description": "Well Noted is an undated symptom and health tracker for tablet, A4 and US Letter. Shown here: the one-minute daily check-in and the symptom log with likely triggers and what helped. A personal record to bring to your appointments.",
+    "alt_text": "Two printable tracker pages in cream and soft teal: a daily check-in titled 'How am I today?' with rating circles for overall feeling, energy and discomfort, and a symptom log table with columns for date, symptom, severity, how long, likely trigger and what helped.",
+    "scheduled_at": "2026-12-03T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Well Noted · symptom tracker",
+      "headline": "Clear notes for every appointment",
+      "subline": "A one-minute daily check-in",
+      "pages": [
+        "print/04.jpg",
+        "print/08.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-04-in-order",
+    "subject": "in-order",
+    "product": "In Order",
+    "category": "work_finance",
+    "guardrail": "finance",
+    "link": "https://shop.obenpaper.com/b/G1jT8",
+    "image_file": "a-2026-12-04-in-order.png",
+    "image_url": "",
+    "title": "Small Business Planner for Digital Shops: Listing Tracker and Pricing Worksheet",
+    "description": "In Order is an undated small-business and digital-shop toolkit for tablet, A4 and US Letter. Shown here: the listing tracker and the pricing and margin worksheet. One calm place to run your shop, from first listing to year-in-review.",
+    "alt_text": "Two printable planner pages in cream and soft green: a listing tracker table with columns for listing, main keywords, price, last refreshed and notes, and a pricing and margin worksheet with lines for cost, listing price, fees and profit per sale.",
+    "scheduled_at": "2026-12-04T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "In Order · shop toolkit",
+      "headline": "Your small shop, kept in order",
+      "subline": "List it, price it, track it",
+      "pages": [
+        "print/06.jpg",
+        "print/08.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-05-quiz",
+    "subject": "quiz",
+    "product": "Planner Quiz",
+    "category": "free_tools",
+    "guardrail": "general",
+    "link": "https://obenpaper.com/quiz",
+    "image_file": "a-2026-12-05-quiz.png",
+    "image_url": "",
+    "title": "Which Planner Is Right for Me? Free Planner Quiz, No Sign-Up",
+    "description": "A free quiz that matches you to a planner. It runs in your browser: nothing to download and no sign-up.",
+    "alt_text": "A white card on a cream background titled 'Find your planner', describing a short free quiz that matches you to a planner, with a badge reading 'Free, no sign-up'.",
+    "scheduled_at": "2026-12-05T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free quiz · planners",
+      "headline": "Not sure which planner fits you?",
+      "subline": "Nothing to download",
+      "card_title": "Find your planner",
+      "card_text": "A short quiz that matches you to a planner.",
+      "badge": "Free, no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-06-in-bloom",
+    "subject": "in-bloom",
+    "product": "In Bloom",
+    "category": "home",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/iX2VI",
+    "image_file": "a-2026-12-06-in-bloom.png",
+    "image_url": "",
+    "title": "Garden Planner Journal with Growing Year and Sowing Calendar, Undated",
+    "description": "In Bloom is an undated, all-in-one garden journal for tablet, A4 and US Letter. Shown here: the growing year by season and the sowing and planting calendar. Plan your year, log every sowing, and watch your garden grow.",
+    "alt_text": "Two printable garden journal pages in cream and green: the growing year with four columns for spring, summer, autumn and winter, and a sowing and planting calendar grid with a row per crop across the months.",
+    "scheduled_at": "2026-12-06T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "In Bloom · garden journal",
+      "headline": "Map out the garden year ahead",
+      "subline": "Season by season, sowing by sowing",
+      "pages": [
+        "print/04.jpg",
+        "print/05.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-07-manga-reading-journal",
+    "subject": "manga-reading-journal",
+    "product": "Manga Reading Journal",
+    "category": "hobbies",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/yfLHF",
+    "image_file": "a-2026-12-07-manga-reading-journal.png",
+    "image_url": "",
+    "title": "Manga Reading Journal with Library and Reading Dashboard, Printable and Tablet",
+    "description": "A reading journal for manga, manhwa and manhua, for tablet, A4 and US Letter. Shown here: the My Reading dashboard and the library, where every series you read gets a rating out of ten. Instant download.",
+    "alt_text": "Two reading journal pages in cream and periwinkle: a My Reading dashboard with boxes for library, currently reading, to-read, reviews, reading log, favourites, challenges and year in reading, and a library table with columns for title, type, genre, status and rating out of ten.",
+    "scheduled_at": "2026-12-07T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Manga Reading Journal · library",
+      "headline": "Every manga series, in one library",
+      "subline": "Manga, manhwa and manhua",
+      "pages": [
+        "print/03.jpg",
+        "print/04.jpg"
+      ]
+    },
+    "made_by": "claude"
   }
 ]
