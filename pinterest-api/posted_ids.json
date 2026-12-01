@@ -544,5 +544,15 @@
     "media": "video",
     "video": "a-2026-11-30-well-rested.mp4",
     "posted_at": "2026-11-30T19:23:59+01:00"
+  },
+  {
+    "pin": "A-2026-12-01-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704422848",
+    "scheduled_at": "2026-12-01T08:00:00",
+    "image": "a-2026-12-01-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-01T12:21:29+01:00"
   }
 ]
