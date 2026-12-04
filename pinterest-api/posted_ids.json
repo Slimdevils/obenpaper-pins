@@ -637,5 +637,15 @@
     "media": "video",
     "video": "a-2026-12-03-self-care-journal.mp4",
     "posted_at": "2026-12-04T06:55:38+01:00"
+  },
+  {
+    "pin": "A-2026-12-04-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704583366",
+    "scheduled_at": "2026-12-04T08:00:00",
+    "image": "a-2026-12-04-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-04T12:21:11+01:00"
   }
 ]
