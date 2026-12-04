@@ -657,5 +657,16 @@
     "image": "a-2026-12-04-in-order.png",
     "media": "image",
     "posted_at": "2026-12-04T15:44:30+01:00"
+  },
+  {
+    "pin": "A-2026-12-04-clocked-in",
+    "product": "Clocked In",
+    "link": "https://www.etsy.com/listing/4530975308",
+    "pinterest_pin_id": "1119003838704600502",
+    "scheduled_at": "2026-12-04T19:00:00",
+    "image": "a-2026-12-04-clocked-in.png",
+    "media": "video",
+    "video": "a-2026-12-04-clocked-in.mp4",
+    "posted_at": "2026-12-04T19:27:20+01:00"
   }
 ]
