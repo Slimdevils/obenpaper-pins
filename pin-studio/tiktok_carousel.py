@@ -32,8 +32,8 @@ def page(img, path, y, width=840):
 
 def step(img, n, title, sub, acc):
     d = ImageDraw.Draw(img)
-    d.ellipse((90, 300, 190, 400), fill=acc + (255,))
-    d.text((140, 350), str(n), font=font("bold", 56), fill=(255, 255, 255, 255), anchor="mm")
+    d.ellipse((90, 330, 180, 420), fill=acc + (255,))  # inside the safe zone (y ≥ 320)
+    d.text((135, 375), str(n), font=font("bold", 52), fill=(255, 255, 255, 255), anchor="mm")
     text_block(img, title, "serif", 78, INK, 520)
     text_block(img, sub, "sans", 44, MUTED, 655, maxw=820)
 
@@ -63,6 +63,20 @@ CAROUSELS = {
             ("end",),
         ],
         end=["undated, 21 pages", "tablet + A4 + US Letter"]),
+    # 6 Dec 2026 — Thursday 10 Dec slot. Pairs with the Backlog tool video (5 Dec,
+    # best video so far). Facts: catalogue "gaming-tracker" only; previews = PDF journal.
+    "gaming-backlog": dict(
+        product="Gaming Tracker", tag="game log & backlog", accent="#5A4FCF", previews="gaming-tracker",
+        slides=[
+            ("hook", "how I'm actually clearing my gaming backlog", "no guilt, just a system"),
+            ("step", 1, "One list for the pile", "Everything waiting for you, why you want it, and a priority.", "08.jpg"),
+            ("step", 2, "Can't choose? Roll for it", "Number the backlog, roll a die, play what comes up.", "09.jpg"),
+            ("step", 3, "One game at a time", "Now playing: progress, hours, and what's up next.", "04.jpg"),
+            ("step", 4, "Log it when it's beaten", "Title, platform, hours, your rating and a tick.", "05.jpg"),
+            ("end",),
+        ],
+        end=["30-page journal + 13-tab spreadsheet", "undated · tablet + A4 + US Letter"],
+        end_title="Gaming Tracker by Obenpaper", no_badge=True),
 }
 
 
@@ -92,11 +106,12 @@ def render(key, outdir):
         else:
             text_block(img, "the whole system lives in one journal", "italic", 76, INK, 520)
             page(img, os.path.join(prev, "01.jpg"), 660, width=760)
-            text_block(img, f"{c['product']} · by Obenpaper", "bold", 58, INK, 1330, maxw=900)
+            text_block(img, c.get("end_title") or f"{c['product']} · by Obenpaper", "bold", 52, INK, 1330, maxw=900)
             text_block(img, c["end"][0], "sans", 40, MUTED, 1400)
             text_block(img, c["end"][1], "sans", 40, MUTED, 1450)
             text_block(img, "search ObenPaper on Etsy", "bold", 50, acc, 1525)
-        badge(img, c["product"], c["tag"], acc)
+        if not c.get("no_badge"):  # badge sits above y 320, outside the safe zone
+            badge(img, c["product"], c["tag"], acc)
         p = os.path.join(outdir, f"{key}-{i:02d}.jpg")
         img.convert("RGB").save(p, quality=84)
         paths.append(p)
