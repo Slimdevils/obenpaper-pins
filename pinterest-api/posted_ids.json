@@ -719,5 +719,16 @@
     "image": "a-2026-12-06-in-bloom.png",
     "media": "image",
     "posted_at": "2026-12-06T12:58:45+01:00"
+  },
+  {
+    "pin": "A-2026-12-06-well-dressed",
+    "product": "Well Dressed",
+    "link": "https://www.etsy.com/listing/4527188846",
+    "pinterest_pin_id": "1119003838704710269",
+    "scheduled_at": "2026-12-06T19:00:00",
+    "image": "a-2026-12-06-well-dressed.png",
+    "media": "video",
+    "video": "a-2026-12-06-well-dressed.mp4",
+    "posted_at": "2026-12-06T19:23:40+01:00"
   }
 ]
