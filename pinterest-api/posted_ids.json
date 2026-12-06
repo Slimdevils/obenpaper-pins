@@ -699,5 +699,15 @@
     "media": "video",
     "video": "a-2026-12-05-wellness-library.mp4",
     "posted_at": "2026-12-05T19:22:46+01:00"
+  },
+  {
+    "pin": "A-2026-12-06-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704691190",
+    "scheduled_at": "2026-12-06T08:00:00",
+    "image": "a-2026-12-06-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-06T12:21:06+01:00"
   }
 ]
