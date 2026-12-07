@@ -730,5 +730,15 @@
     "media": "video",
     "video": "a-2026-12-06-well-dressed.mp4",
     "posted_at": "2026-12-06T19:23:40+01:00"
+  },
+  {
+    "pin": "A-2026-12-07-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704745510",
+    "scheduled_at": "2026-12-07T08:00:00",
+    "image": "a-2026-12-07-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-07T12:21:30+01:00"
   }
 ]
