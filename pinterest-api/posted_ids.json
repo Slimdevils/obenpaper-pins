@@ -782,5 +782,15 @@
     "media": "video",
     "video": "a-2026-12-08-in-session.mp4",
     "posted_at": "2026-12-08T19:21:59+01:00"
+  },
+  {
+    "pin": "A-2026-12-09-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704850156",
+    "scheduled_at": "2026-12-09T12:00:00",
+    "image": "a-2026-12-09-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-09T12:21:02+01:00"
   }
 ]
