@@ -803,5 +803,15 @@
     "media": "video",
     "video": "a-2026-12-09-kept-close.mp4",
     "posted_at": "2026-12-09T19:23:39+01:00"
+  },
+  {
+    "pin": "A-2026-12-10-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704901021",
+    "scheduled_at": "2026-12-10T12:00:00",
+    "image": "a-2026-12-10-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-10T12:21:13+01:00"
   }
 ]
