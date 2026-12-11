@@ -824,5 +824,15 @@
     "media": "video",
     "video": "a-2026-12-10-student-planner.mp4",
     "posted_at": "2026-12-10T19:24:38+01:00"
+  },
+  {
+    "pin": "A-2026-12-11-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838704953218",
+    "scheduled_at": "2026-12-11T12:00:00",
+    "image": "a-2026-12-11-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-11T12:20:52+01:00"
   }
 ]
