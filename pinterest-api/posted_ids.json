@@ -834,5 +834,16 @@
     "image": "a-2026-12-11-advent.png",
     "media": "image",
     "posted_at": "2026-12-11T12:20:52+01:00"
+  },
+  {
+    "pin": "A-2026-12-11-in-tune",
+    "product": "In Tune",
+    "link": "https://www.etsy.com/listing/4523690293",
+    "pinterest_pin_id": "1119003838704972458",
+    "scheduled_at": "2026-12-11T19:00:00",
+    "image": "a-2026-12-11-in-tune.png",
+    "media": "video",
+    "video": "a-2026-12-11-in-tune.mp4",
+    "posted_at": "2026-12-11T19:22:36+01:00"
   }
 ]
