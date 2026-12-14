@@ -77,6 +77,20 @@ CAROUSELS = {
         ],
         end=["30-page journal + 13-tab spreadsheet", "undated · tablet + A4 + US Letter"],
         end_title="Gaming Tracker by Obenpaper", no_badge=True),
+    # 14 Dec 2026 — Thursday 17 Dec slot. Facts: catalogue "clear-head" only
+    # (dump, sort, act; dump by life area; sort page; 20 pages; tablet + A4 + US Letter).
+    "clear-head-dump": dict(
+        product="Clear Head", tag="brain dump journal", accent="#A24FB8", previews="clear-head", hook_art="notes",
+        slides=[
+            ("hook", "how I empty my head when it's too full", "dump, sort, act"),
+            ("step", 1, "Dump it all out", "Everything on your mind, in any order. Don't organise it yet.", "04.jpg"),
+            ("step", 2, "Stuck? Go area by area", "Work, home, people, money, health, ideas. One corner at a time.", "06.jpg"),
+            ("step", 3, "Give every line a home", "Do now, do soon, schedule, ask, keep as an idea, or let it go.", "07.jpg"),
+            ("step", 4, "Then act on the few", "Pull the real next steps onto your list. The rest can wait.", "02.jpg"),
+            ("end",),
+        ],
+        end=["a brain dump journal, 20 pages", "tablet + A4 + US Letter"],
+        end_title="Clear Head by Obenpaper", no_badge=True),
 }
 
 
@@ -97,6 +111,17 @@ def render(key, outdir):
                 d.ellipse((470, 960, 750, 1240), fill=CREAM + (255,))
                 for sx, sy, r in ((720, 1040, 9), (770, 1110, 6), (690, 1180, 5)):
                     d.ellipse((sx - r, sy - r, sx + r, sy + r), fill=acc + (255,))
+            elif c.get("hook_art") == "notes":
+                import random
+                rnd = random.Random(7)
+                for k in range(7):
+                    note = Image.new("RGBA", (300, 210), (255, 255, 255, 255))
+                    nd = ImageDraw.Draw(note)
+                    nd.rectangle((0, 0, 299, 209), outline=acc + (255,), width=4)
+                    for ly in range(50, 200, 34):
+                        nd.line((24, ly, 24 + rnd.randint(150, 250), ly), fill=(180, 170, 160, 255), width=5)
+                    note = note.rotate(rnd.uniform(-24, 24), expand=True, resample=Image.BICUBIC)
+                    img.alpha_composite(note, (494 - note.width // 2 + rnd.randint(-170, 170), 1160 + rnd.randint(-30, 100) - note.height // 2))
             else:
                 books(img, 390, 1420, 11, acc, seed=2)
             text_block(img, "swipe for the system", "bold", 48, MUTED, 1500)
