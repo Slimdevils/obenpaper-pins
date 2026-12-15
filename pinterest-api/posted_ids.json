@@ -908,5 +908,15 @@
     "media": "video",
     "video": "a-2026-12-14-travel-journal.mp4",
     "posted_at": "2026-12-14T19:22:22+01:00"
+  },
+  {
+    "pin": "A-2026-12-15-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838705166408",
+    "scheduled_at": "2026-12-15T08:00:00",
+    "image": "a-2026-12-15-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-15T12:21:08+01:00"
   }
 ]
