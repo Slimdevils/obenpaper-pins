@@ -939,5 +939,15 @@
     "media": "video",
     "video": "a-2026-12-15-tool-cost-per-wear.mp4",
     "posted_at": "2026-12-15T19:23:37+01:00"
+  },
+  {
+    "pin": "A-2026-12-16-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838705218531",
+    "scheduled_at": "2026-12-16T12:00:00",
+    "image": "a-2026-12-16-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-16T12:21:11+01:00"
   }
 ]
