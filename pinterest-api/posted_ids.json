@@ -980,5 +980,15 @@
     "media": "video",
     "video": "a-2026-12-17-tool-books-per-year.mp4",
     "posted_at": "2026-12-17T19:22:34+01:00"
+  },
+  {
+    "pin": "A-2026-12-18-advent",
+    "product": "Advent Calendar",
+    "link": "https://obenpaper.com/advent",
+    "pinterest_pin_id": "1119003838705323007",
+    "scheduled_at": "2026-12-18T12:00:00",
+    "image": "a-2026-12-18-advent.png",
+    "media": "image",
+    "posted_at": "2026-12-18T12:20:57+01:00"
   }
 ]
