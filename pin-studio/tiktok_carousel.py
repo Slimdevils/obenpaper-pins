@@ -91,6 +91,22 @@ CAROUSELS = {
         ],
         end=["a brain dump journal, 20 pages", "tablet + A4 + US Letter"],
         end_title="Clear Head by Obenpaper", no_badge=True),
+    # 20 Dec 2026 — New Year carousel (Thu 24 Dec already holds the 18:00 advent post,
+    # slot to be chosen by Luc). Facts: catalogue "habit-tracker" only (undated, habit
+    # foundations, monthly grid, "consistency beats intensity", 18 pages, tablet + A4 + US Letter);
+    # step wording from its "How to use this tracker" page.
+    "habit-tracker-january": dict(
+        product="Habit Tracker", tag="habit tracker", accent="#1F6E62", previews="habit-tracker", hook_art="grid",
+        slides=[
+            ("hook", "how I'm keeping my habits past January", "a system, not a resolution"),
+            ("step", 1, "Three to six, not twelve", "Fewer is better: the handful you can actually keep.", "03.jpg"),
+            ("step", 2, "Write down why", "Each habit, the reason it matters, and the days you'll do it.", "04.jpg"),
+            ("step", 3, "One square a day", "Fill it in when you do it. Aim for the longest chain.", "05.jpg"),
+            ("step", 4, "Review, don't judge", "A missed day isn't failure, it's data. Adjust and keep going.", "02.jpg"),
+            ("end",),
+        ],
+        end=["undated: reuse it any month, any year", "18 pages · tablet + A4 + US Letter"],
+        end_title="Habit Tracker by Obenpaper", no_badge=True),
 }
 
 
@@ -122,6 +138,16 @@ def render(key, outdir):
                         nd.line((24, ly, 24 + rnd.randint(150, 250), ly), fill=(180, 170, 160, 255), width=5)
                     note = note.rotate(rnd.uniform(-24, 24), expand=True, resample=Image.BICUBIC)
                     img.alpha_composite(note, (494 - note.width // 2 + rnd.randint(-170, 170), 1160 + rnd.randint(-30, 100) - note.height // 2))
+            elif c.get("hook_art") == "grid":
+                d = ImageDraw.Draw(img)
+                cols, rows, sz, gap = 7, 4, 84, 14
+                x0 = 494 - (cols * sz + (cols - 1) * gap) // 2
+                filled = 19  # a chain with one gap, to match "a missed day is data"
+                for k in range(cols * rows):
+                    r, cc = divmod(k, cols)
+                    box = (x0 + cc * (sz + gap), 1000 + r * (sz + gap), x0 + cc * (sz + gap) + sz, 1000 + r * (sz + gap) + sz)
+                    on = k < filled and k != 11
+                    d.rounded_rectangle(box, radius=14, fill=(acc + (255,)) if on else (255, 255, 255, 255), outline=acc + (255,), width=4)
             else:
                 books(img, 390, 1420, 11, acc, seed=2)
             text_block(img, "swipe for the system", "bold", 48, MUTED, 1500)
