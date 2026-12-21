@@ -2347,5 +2347,180 @@
     "alt_text": "A blank undated planner page on a cream card under the heading 'The first page of next year'.",
     "scheduled_at": "2026-12-24T12:00:00",
     "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-25-made-to-order",
+    "subject": "made-to-order",
+    "product": "Made to Order",
+    "category": "custom_planners",
+    "guardrail": "general",
+    "link": "https://obenpaper.com/made-to-order",
+    "image_file": "a-2026-12-25-made-to-order.png",
+    "image_url": "",
+    "title": "Custom Digital Planner Made for You — Pick the Colour, Cover and Pages",
+    "description": "A made-to-order planner for tablet, A4 or US Letter, built one at a time. You choose the colour, the cover lettering, the format and the pages, and you see a free sample before you pay.",
+    "alt_text": "A cream card with the heading 'Made one at a time' and a short note about choosing colour, cover lettering, format and pages, with a free sample before paying.",
+    "scheduled_at": "2026-12-25T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Made to order",
+      "headline": "A planner in your own colour",
+      "subline": "Tablet, A4 or US Letter",
+      "card_title": "Made one at a time",
+      "card_text": "Choose the colour, the cover lettering, the format and the pages. A free sample comes before you pay.",
+      "badge": "Free sample first"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-26-in-mind",
+    "subject": "in-mind",
+    "product": "In Mind",
+    "category": "self_care",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4528396719",
+    "image_file": "a-2026-12-26-in-mind.png",
+    "image_url": "",
+    "title": "Mental Health Journal with Daily Check-In and Thought Reframe Pages, Printable",
+    "description": "In Mind is a mental health journal for tablet, A4 and US Letter. The daily check-in takes a minute, and the catch-the-thought page helps you find a kinder one. No streaks: skip what you can't. Instant download.",
+    "alt_text": "Two In Mind journal pages fanned out: a daily check-in with mood, energy and sleep rows, and a 'Catch the thought, find a kinder one' page with boxes for the situation and the thought.",
+    "scheduled_at": "2026-12-26T12:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "In Mind · catch the thought",
+      "headline": "Catch the thought, find a kinder one",
+      "subline": "A mental health journal · no streaks",
+      "pages": [
+        "print/05.jpg",
+        "print/07.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-26-well-rested",
+    "subject": "well-rested",
+    "product": "Well Rested",
+    "category": "self_care",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/hzISQ",
+    "image_file": "a-2026-12-26-well-rested.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2026-12-26-well-rested.mp4",
+    "title": "Sleep Journal with Sleep Log and Nightly Check-In, Undated Digital Planner",
+    "description": "Well Rested is an undated sleep and rest journal for tablet, A4 and US Letter. Know your normal, keep a quick sleep log, and note how each night went to notice your own pattern. No streaks, no pressure.",
+    "alt_text": "A short video in a tablet frame: the midnight-blue Well Rested cover, then the 'Know your normal' page, the quick sleep log table and the nightly 'How did I sleep?' page.",
+    "scheduled_at": "2026-12-26T19:00:00",
+    "tile": {
+      "layout": "video",
+      "kicker": "Well Rested · sleep journal",
+      "headline": "Know your normal, night by night",
+      "subline": "Tablet, A4 and US Letter",
+      "pages": [
+        "tablet/01.jpg",
+        "tablet/05.jpg",
+        "tablet/07.jpg",
+        "tablet/08.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-27-tool-final-score",
+    "subject": "tool-final-score",
+    "product": "Final Score Tool",
+    "category": "student_planner",
+    "guardrail": "tools",
+    "link": "https://obenpaper.com/tools/final-score",
+    "image_file": "a-2026-12-27-tool-final-score.png",
+    "image_url": "",
+    "title": "Final Grade Calculator — Work Out the Mark You Need on What's Left",
+    "description": "A free final score calculator in the browser. Put in what each piece of the course is worth and what you scored, and it works out the mark you need on what's left. No sign-up.",
+    "alt_text": "A cream card titled 'What's left, worked out', explaining that you enter each piece of the course and your scores to see the mark you need.",
+    "scheduled_at": "2026-12-27T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · final score",
+      "headline": "Work out the mark you need",
+      "subline": "Free in the browser, no sign-up",
+      "card_title": "What's left, worked out",
+      "card_text": "Put in what each piece of the course is worth and what you scored. It works out the mark you need on the rest.",
+      "badge": "Free · no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-27-well-spent",
+    "subject": "well-spent",
+    "product": "Well Spent",
+    "category": "work_finance",
+    "guardrail": "finance",
+    "link": "https://www.etsy.com/listing/4556782640",
+    "image_file": "a-2026-12-27-well-spent.png",
+    "image_url": "",
+    "title": "Debt Tracker Page for Every Account, Undated Personal Finance Journal",
+    "description": "Well Spent is an undated personal finance journal with a spreadsheet and challenge cards. Each debt gets its own page, so every account has a place to plan your own money. Instant digital download.",
+    "alt_text": "A Well Spent debt page in a tablet frame, with fields for the account, a payments table and a box for the rollover, under a petrol-blue tab bar.",
+    "scheduled_at": "2026-12-27T19:00:00",
+    "tile": {
+      "layout": "tablet",
+      "kicker": "Well Spent · debt pages",
+      "headline": "One page for every debt",
+      "subline": "PDF journal, spreadsheet and challenge cards",
+      "pages": [
+        "tablet/08.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-28-focus",
+    "subject": "focus",
+    "product": "Focus Timer",
+    "category": "free_tools",
+    "guardrail": "general",
+    "link": "https://obenpaper.com/focus",
+    "image_file": "a-2026-12-28-focus.png",
+    "image_url": "",
+    "title": "Free Focus Timer in Your Browser — Quiet, Simple, No Sign-Up",
+    "description": "A quiet focus timer from Obenpaper. It runs free in the browser, with nothing to download and no sign-up.",
+    "alt_text": "A cream card titled 'Nothing to install' describing a quiet focus timer that runs free in the browser.",
+    "scheduled_at": "2026-12-28T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · focus timer",
+      "headline": "A quiet timer for the work at hand",
+      "subline": "Free in the browser",
+      "card_title": "Nothing to install",
+      "card_text": "A quiet focus timer that runs in the browser. Free, nothing to download, no sign-up.",
+      "badge": "Free · no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-28-travel-pair",
+    "subject": "travel-pair",
+    "product": "Travel Pair",
+    "category": "travel",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/YDASl",
+    "image_file": "a-2026-12-28-travel-pair.png",
+    "image_url": "",
+    "title": "Solo Travel Planner Bundle with Trip Overview and See and Do Pages, Printable",
+    "description": "Travel Pair puts the Solo Travel Planner and the Travel Journal & Planner together, five PDFs in one download. Plan the trip on the trip overview and the see-and-do list, then keep the journal.",
+    "alt_text": "Two Solo Travel Planner pages fanned out: a trip overview with destination, dates, flights and where I'm staying, and a 'See & do' page with a top three and lists for solo plans and group tours.",
+    "scheduled_at": "2026-12-28T19:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Travel Pair · trip overview",
+      "headline": "Where you're going, what you'll see",
+      "subline": "Two travel journals, five PDFs",
+      "pages": [
+        "print/03.jpg",
+        "print/06.jpg"
+      ]
+    },
+    "made_by": "claude"
   }
 ]
