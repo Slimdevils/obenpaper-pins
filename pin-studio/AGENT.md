@@ -75,6 +75,22 @@ runs fail), still fill the queue, and report the problem in one line.
   (never a video — it would sit next to a promo), and link them to the
   **store**, not Etsy — that day's promo already sends its click to Etsy.
 
+## 2c. Five priority products (Luc, 25 Dec 2026 → 24 Jan 2027)
+
+- Five products come first: `manga-reading-journal`, `well-dressed`,
+  `in-order`, `well-spent`, `digital-planner`. In each run, give each of them
+  one pin about every 7 days (the 6-day rule still holds) before filling the
+  other slots. For these five only, this overrides "every subject comes round
+  before any subject runs a third time".
+- Link these pins to **Etsy** (`"link_to": "etsy"`), where their results are read.
+- Each one shows the product being used on **one specific problem**, not a list
+  of features: several outfits from the same clothes; what a finished review
+  page looks like; sales minus expenses to the real profit; what an extra
+  repayment changes; opening January 2027 and jumping to a week. Use a filled-in
+  page (`filled-*.jpg` in the previews) where one exists and is unused.
+- Well Spent and In Order keep the finance guardrail: no advice, no promised date.
+- Keep the rest of the catalogue in the remaining slots.
+
 ## 3. Plan the batch
 
 One pin per slot. Choose subjects so that:
