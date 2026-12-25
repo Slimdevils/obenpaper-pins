@@ -23,7 +23,8 @@
         "Dashboard pages: year at a glance, courses, timetable, goals and focus, monthly, weekly, exams and study, grades",
         "Instant digital download",
         "Pages shown in the previews: My Year dashboard, year at a glance, courses, weekly timetable, goals & focus, exams & study plan, grade tracker, monthly calendar",
-        "Previews: the tablet pages (tablet/01–10) are clean renders from the dated tablet PDF (9 Nov 2026); the print pages still carry the old obenpaper.com watermark — use tablet pages only (layout tablet or video), never the print pages"
+        "Previews: the tablet pages (tablet/01–10) are clean renders from the dated tablet PDF (9 Nov 2026); the print pages still carry the old obenpaper.com watermark — use tablet pages only (layout tablet or video), never the print pages",
+        "tablet/filled-timetable is the real weekly timetable page filled in as an example January semester. Say it is an example"
       ],
       "etsy_link": "https://www.etsy.com/listing/4520206351"
     },
@@ -225,9 +226,9 @@
       "link": "https://shop.obenpaper.com/b/yfLHF",
       "guardrail": "general",
       "accent": {
-        "main": "#5B5BD6",
-        "dark": "#4646B8",
-        "bg": "#E3E1F5"
+        "main": "#E0451F",
+        "dark": "#9A2D13",
+        "bg": "#F8E4DC"
       },
       "previews": "previews/manga-reading-journal",
       "facts": [
@@ -235,10 +236,12 @@
         "Track every series you read, rate it out of ten, and remember why you loved it",
         "Library, currently reading, to-read pile, reviews, reading log, favourites, challenges, year in reading",
         "Separate indexes for manga, manhwa and manhua; an upcoming-releases page for new chapters, volumes and seasons",
-        "269 pages; formats: tablet (landscape, hyperlinked), A4 and US Letter",
+        "270 pages; formats: tablet (landscape, hyperlinked), A4 and US Letter",
         "Instant digital download",
         "No real series titles, covers or characters on any page — never name or show one in a pin",
-        "Pages shown in the previews: cover, name page, My Reading dashboard, library, manga / manhwa / manhua overviews, currently reading, to-read list, upcoming releases"
+        "Pages shown in the previews: cover, name page, My Reading dashboard, library, manga / manhwa / manhua overviews, currently reading, to-read list, upcoming releases",
+        "Review pages: cover space, type, genre, dates, chapters, format, rating out of ten, favourite characters, thoughts and review, best moments and quotes, one-line verdict",
+        "tablet/filled-review is a real review page filled in with an invented series. Say the series is made up. Previews: tablet pages are the current red-orange file; the print previews are still the old indigo, so use tablet pages only"
       ],
       "etsy_link": "https://www.etsy.com/listing/4520754254"
     },
@@ -606,7 +609,9 @@
         "Your style in your words, a wardrobe palette, where your clothes actually live, closet audit, keep / mend / let go",
         "23 pages; formats: tablet, A4 and US Letter",
         "Instant digital download",
-        "Pages shown in the previews: cover, the capsule method, your style in your words, a wardrobe that matches itself, where your clothes actually live, closet audit, keep, mend or let go"
+        "Pages shown in the previews: cover, the capsule method, your style in your words, a wardrobe that matches itself, where your clothes actually live, closet audit, keep, mend or let go",
+        "Also in the planner: Everything at a glance (20 numbered slots), Outfit formulas (top + bottom + layer + shoes = the look, 8 lines) and two Signature outfits pages (three looks each)",
+        "tablet/filled-outfit-formulas and tablet/filled-signature-outfits are the real pages filled in as an example: five outfits from ten pieces. Say it is an example"
       ]
     },
     {

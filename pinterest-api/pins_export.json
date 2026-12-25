@@ -2522,5 +2522,98 @@
       ]
     },
     "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-29-well-dressed",
+    "subject": "well-dressed",
+    "product": "Well Dressed",
+    "category": "home",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4527188846",
+    "image_file": "a-2026-12-29-well-dressed.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2026-12-29-well-dressed.mp4",
+    "title": "Capsule Wardrobe Planner — 5 Outfits from 10 Pieces, Written on One Page",
+    "description": "Ten pieces, five outfits, one page. This short video fills in the Outfit formulas page of Well Dressed, an undated capsule wardrobe planner: top, bottom, layer and shoes on one line, then the look. Filled in as an example. Tablet, A4 and US Letter. Instant download.",
+    "alt_text": "A short video: ten drawn clothing items above a planner page titled Outfit formulas. Four pieces light up at a time while five outfits are written in, then two Signature outfits pages show the looks drawn.",
+    "scheduled_at": "2026-12-29T12:00:00",
+    "tile": {
+      "layout": "clip",
+      "file": "wardrobe-5-outfits.mp4"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-30-student-planner",
+    "subject": "student-planner",
+    "product": "Student Planner",
+    "category": "student_planner",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4520206351",
+    "image_file": "a-2026-12-30-student-planner.png",
+    "image_url": "",
+    "title": "Weekly Class Timetable for the January Semester, Student Planner 2026–27",
+    "description": "The weekly timetable page of the Student Planner 2026–27, filled in as an example January semester: classes, rooms, lunch and a quiz date in one view. Dated and undated editions for tablet, A4 and US Letter. Instant download.",
+    "alt_text": "A tablet showing a planner page titled Weekly timetable, filled in by hand with colour-marked classes, rooms and times from Monday to Saturday for a January semester.",
+    "scheduled_at": "2026-12-30T12:00:00",
+    "tile": {
+      "layout": "tablet",
+      "kicker": "Student Planner · weekly timetable",
+      "headline": "A January semester on one page",
+      "subline": "Filled in as an example",
+      "pages": [
+        "tablet/filled-timetable.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-31-manga-reading-journal",
+    "subject": "manga-reading-journal",
+    "product": "Manga Reading Journal",
+    "category": "hobbies",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4520754254",
+    "image_file": "a-2026-12-31-manga-reading-journal.png",
+    "image_url": "",
+    "title": "Manga Reading Journal Review Page — What a Finished Entry Looks Like",
+    "description": "A finished review page from the Manga Reading Journal, for manga, manhwa and manhua. Add the cover, rate it out of ten, keep the best moments and a one-line verdict. The series shown is made up. Tablet, A4 and US Letter. Instant download.",
+    "alt_text": "A tablet showing a filled-in reading journal page for an invented series, with a drawn cover, a nine out of ten rating, favourite characters, a handwritten review and best moments.",
+    "scheduled_at": "2026-12-31T12:00:00",
+    "tile": {
+      "layout": "tablet",
+      "kicker": "Manga Reading Journal · reviews",
+      "headline": "What a finished entry looks like",
+      "subline": "An example with a made-up series",
+      "pages": [
+        "tablet/filled-review.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-05-well-dressed",
+    "subject": "well-dressed",
+    "product": "Well Dressed",
+    "category": "home",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4527188846",
+    "image_file": "a-2027-01-05-well-dressed.png",
+    "image_url": "",
+    "title": "Outfit Planner Pages for a Capsule Wardrobe, Tablet and Printable",
+    "description": "The Signature outfits page of Well Dressed, an undated capsule wardrobe planner, filled in as an example. Draw or paste the look, then note the occasion, the pieces and the shoes. Tablet, A4 and US Letter. Instant download.",
+    "alt_text": "A tablet showing a planner page titled Signature outfits with three drawn looks, each with a handwritten occasion, pieces, shoes and finishing touch.",
+    "scheduled_at": "2027-01-05T12:00:00",
+    "tile": {
+      "layout": "tablet",
+      "kicker": "Well Dressed · signature outfits",
+      "headline": "Three looks, planned in advance",
+      "subline": "Filled in as an example",
+      "pages": [
+        "tablet/filled-signature-outfits.jpg"
+      ]
+    },
+    "made_by": "claude"
   }
 ]
