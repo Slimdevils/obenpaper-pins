@@ -2615,5 +2615,92 @@
       ]
     },
     "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-30-in-order",
+    "subject": "in-order",
+    "product": "In Order",
+    "category": "work_finance",
+    "guardrail": "finance",
+    "link": "https://www.etsy.com/listing/4527319283",
+    "image_file": "a-2026-12-30-in-order.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2026-12-30-in-order.mp4",
+    "title": "Small Business Spreadsheet — See Your Actual Profit After Expenses",
+    "description": "Sales are easy to count. What you kept is harder. This short video types one month of sales and costs into In Order, a small business spreadsheet for Excel and Google Sheets, and the profit line works itself out. Example figures. Instant download.",
+    "alt_text": "A short video of a small business spreadsheet with example figures: sales and then costs are typed in one by one, and the monthly profit and loss tab ends on 1,240 in sales, 756 in expenses and 484 in profit.",
+    "scheduled_at": "2026-12-30T19:00:00",
+    "tile": {
+      "layout": "clip",
+      "file": "in-order-profit-pin.mp4"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-01-digital-planner",
+    "subject": "digital-planner",
+    "product": "Digital Planner 2026–27",
+    "category": "planners",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4520049405",
+    "image_file": "a-2027-01-01-digital-planner.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2027-01-01-digital-planner.mp4",
+    "title": "Digital Planner 2027 — Find Any Week in Two Taps",
+    "description": "No scrolling to find a week. This short video opens January 2027 in the Digital Planner, taps a date to reach that week, then moves to the daily page and the habit tracker. Dated June 2026 to December 2027. Tablet, A4 and US Letter. Entries are examples.",
+    "alt_text": "A short video of a digital planner on January 2027, filled in as an example: a date is tapped to open its week, then the daily page and the habit tracker are shown.",
+    "scheduled_at": "2027-01-01T12:00:00",
+    "tile": {
+      "layout": "clip",
+      "file": "digital-planner-january-pin.mp4"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-01-in-session",
+    "subject": "in-session",
+    "product": "In Session",
+    "category": "teacher_planner",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/XFteK",
+    "image_file": "a-2027-01-01-in-session.png",
+    "image_url": "",
+    "title": "Teacher Planner with Class Timetable Page, Undated, Tablet and Printable",
+    "description": "The timetable page of In Session, an undated teacher planner and lesson plan book. Write the week's classes once and keep it in front of your lesson plans. Start any week of any year. Tablet, A4 and US Letter. Instant download.",
+    "alt_text": "A tablet showing the blank My timetable page of a teacher planner.",
+    "scheduled_at": "2027-01-01T19:00:00",
+    "tile": {
+      "layout": "tablet",
+      "kicker": "In Session · timetable",
+      "headline": "Your teaching week on one page",
+      "subline": "Undated · tablet, A4 & US Letter",
+      "pages": [
+        "tablet/04.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-02-well-spent",
+    "subject": "well-spent",
+    "product": "Well Spent",
+    "category": "work_finance",
+    "guardrail": "finance",
+    "link": "https://www.etsy.com/listing/4556782640",
+    "image_file": "a-2027-01-02-well-spent.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2027-01-02-well-spent.mp4",
+    "title": "Debt Tracker Spreadsheet — See What an Extra 100 a Month Changes",
+    "description": "Does a bit extra each month make a difference? This short video changes one cell in Well Spent, a debt tracker spreadsheet for Excel and Google Sheets, and the estimated date moves. Estimates from example figures, with fixed payments and no new borrowing. Instant download.",
+    "alt_text": "A short video of a debt tracker spreadsheet with example figures: extra payments of 50, 100 and 200 a month are typed in, and the estimated end date moves from November 2029 to July 2029, March 2029 and November 2028.",
+    "scheduled_at": "2027-01-02T12:00:00",
+    "tile": {
+      "layout": "clip",
+      "file": "well-spent-extra-repayments-pin.mp4"
+    },
+    "made_by": "claude"
   }
 ]
