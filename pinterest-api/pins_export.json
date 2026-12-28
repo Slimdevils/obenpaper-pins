@@ -1649,7 +1649,7 @@
     "title": "Student Planner Grade Tracker — Every Mark in One Place",
     "description": "The Student Planner 2026–27 has dashboard pages for the year, courses, timetable, goals, exams and grades. This pin shows the grade tracker: each subject and assessment with its weight, grade and target, so the term's marks sit on one page. Dated and undated editions, tablet, A4 and US Letter. Instant download.",
     "alt_text": "A tablet showing a planner page titled Grade tracker, a table with columns for subject, assessment, weight, grade, target and on track.",
-    "scheduled_at": "2026-12-24T19:00:00",
+    "scheduled_at": "2027-01-05T19:00:00",
     "tile": {
       "layout": "tablet",
       "kicker": "Student Planner · 2026–27",
@@ -2700,6 +2700,182 @@
     "tile": {
       "layout": "clip",
       "file": "well-spent-extra-repayments-pin.mp4"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-29-self-care-journal",
+    "subject": "self-care-journal",
+    "product": "Self-Care Journal",
+    "category": "self_care",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4522879722",
+    "image_file": "a-2026-12-29-self-care-journal.png",
+    "image_url": "",
+    "title": "Morning Pages and Evening Wind-Down Journal Pages, Undated Self-Care Journal Printable",
+    "description": "The Self-Care Journal is an undated wellness journal for tablet, A4 and US Letter. Morning pages to start the day, an evening wind-down to close it. No streaks, no guilt: skip pages and come back when you can.",
+    "alt_text": "Two Self-Care Journal pages fanned out: morning pages with today's intention and three small graces, and an evening wind-down page with a soft pink box for what to set down before sleep.",
+    "scheduled_at": "2026-12-29T19:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Self-Care Journal · morning and evening",
+      "headline": "Open the day, then close it gently",
+      "subline": "Undated · no streaks, no guilt",
+      "pages": [
+        "print/08.jpg",
+        "print/09.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2026-12-31-tool-week-hours",
+    "subject": "tool-week-hours",
+    "product": "Week Hours Tool",
+    "category": "free_tools",
+    "guardrail": "tools",
+    "link": "https://obenpaper.com/tools/week-hours",
+    "image_file": "a-2026-12-31-tool-week-hours.png",
+    "image_url": "",
+    "title": "Weekly Time Calculator — See What's Left of Your 168 Hours",
+    "description": "A free calculator for where the week goes. A week is 168 hours: put in what already has a claim on them and see what is genuinely left. Free in the browser, no sign-up.",
+    "alt_text": "A cream card titled 'What's genuinely left', explaining that you enter what already claims your 168 weekly hours to see the rest.",
+    "scheduled_at": "2026-12-31T19:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · week hours",
+      "headline": "168 hours, and what's left of them",
+      "subline": "Free in the browser, no sign-up",
+      "card_title": "What's genuinely left",
+      "card_text": "Put in what already has a claim on your week. The calculator shows the hours that are still yours.",
+      "badge": "Free · no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-02-gaming-tracker",
+    "subject": "gaming-tracker",
+    "product": "Gaming Tracker",
+    "category": "hobbies",
+    "guardrail": "general",
+    "link": "https://shop.obenpaper.com/b/jKUYT",
+    "image_file": "a-2027-01-02-gaming-tracker.png",
+    "image_url": "",
+    "title": "Gaming Journal with Gamer Profile and Now Playing Pages, Undated Printable",
+    "description": "The Gaming Tracker journal is undated, for tablet, A4 and US Letter. Start with your gamer profile, then keep what you're playing now on its own page. It also comes as a spreadsheet edition.",
+    "alt_text": "Two Gaming Tracker journal pages fanned out: a 'My gamer profile' page with gamertags and favourite genres, and a 'Now playing' dashboard with the current game, up next and this week's goal.",
+    "scheduled_at": "2027-01-02T19:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Gaming Tracker · now playing",
+      "headline": "What you're playing, all in one place",
+      "subline": "Undated gaming journal",
+      "pages": [
+        "print/03.jpg",
+        "print/04.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-03-tool-scale-recipe",
+    "subject": "tool-scale-recipe",
+    "product": "Recipe Scaler Tool",
+    "category": "free_tools",
+    "guardrail": "tools",
+    "link": "https://obenpaper.com/tools/scale-recipe",
+    "image_file": "a-2027-01-03-tool-scale-recipe.png",
+    "image_url": "",
+    "title": "Recipe Scaling Tool — Resize Ingredient Quantities for Any Number of Servings",
+    "description": "A free tool to scale a recipe. Paste the ingredient list, say how many it serves and how many you need, and every quantity is rescaled. Free in the browser, no sign-up.",
+    "alt_text": "A cream card titled 'Every quantity, rescaled', explaining that you paste an ingredient list and choose the servings you need.",
+    "scheduled_at": "2027-01-03T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · scale a recipe",
+      "headline": "Serves four, but you need six",
+      "subline": "Free in the browser, no sign-up",
+      "card_title": "Every quantity, rescaled",
+      "card_text": "Paste the ingredient list, say how many it serves and how many you need. Every amount changes to match.",
+      "badge": "Free · no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-03-self-care-collection",
+    "subject": "self-care-collection",
+    "product": "The Self-Care Collection",
+    "category": "self_care",
+    "guardrail": "in_tune_en",
+    "link": "https://shop.obenpaper.com/b/SL3mD",
+    "image_file": "a-2027-01-03-self-care-collection.png",
+    "image_url": "",
+    "media": "video",
+    "video_file": "a-2027-01-03-self-care-collection.mp4",
+    "title": "Self-Care Journal Bundle: Four Undated Wellness Journals in One Download",
+    "description": "The Self-Care Collection brings four undated journals together: the Self-Care Journal, In Tune, Well Noted and Well Rested. Each comes in tablet, A4 and US Letter. Instant digital download.",
+    "alt_text": "A short video in a tablet frame showing the four journal covers one after another: Self-Care Journal, In Tune, Well Noted and Well Rested.",
+    "scheduled_at": "2027-01-03T19:00:00",
+    "tile": {
+      "layout": "video",
+      "kicker": "The Self-Care Collection",
+      "headline": "Four wellness journals, one download",
+      "subline": "Tablet, A4 and US Letter",
+      "pages": [
+        "tablet/01.jpg",
+        "tablet/02.jpg",
+        "tablet/03.jpg",
+        "tablet/04.jpg"
+      ]
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-04-tool-backlog",
+    "subject": "tool-backlog",
+    "product": "Backlog Tool",
+    "category": "free_tools",
+    "guardrail": "tools",
+    "link": "https://obenpaper.com/tools/backlog",
+    "image_file": "a-2027-01-04-tool-backlog.png",
+    "image_url": "",
+    "title": "Game Backlog Calculator — How Long Until Your Backlog Is Done",
+    "description": "A free calculator for games. Put in how many hours are sitting unplayed and how many you get in a week, and it gives you the date the backlog clears. Free in the browser, no sign-up.",
+    "alt_text": "A cream card titled 'Hours in, a date out', explaining that you enter backlog hours and weekly play time to get a date.",
+    "scheduled_at": "2027-01-04T12:00:00",
+    "tile": {
+      "layout": "type",
+      "kicker": "Free tool · game backlog",
+      "headline": "Put a date on the game backlog",
+      "subline": "Free in the browser, no sign-up",
+      "card_title": "Hours in, a date out",
+      "card_text": "Put in the hours sitting unplayed and the hours you get each week. It gives you the date.",
+      "badge": "Free · no sign-up"
+    },
+    "made_by": "claude"
+  },
+  {
+    "id": "A-2027-01-04-well-noted",
+    "subject": "well-noted",
+    "product": "Well Noted",
+    "category": "self_care",
+    "guardrail": "general",
+    "link": "https://www.etsy.com/listing/4523972859",
+    "image_file": "a-2027-01-04-well-noted.png",
+    "image_url": "",
+    "title": "Health Snapshot and Food and Water Log Pages, Undated Symptom Tracker Printable",
+    "description": "Well Noted is an undated symptom and health tracker for tablet, A4 and US Letter. The health snapshot keeps the basics on one page, and the food, water and intake log sits beside it. A personal record to share with your doctor.",
+    "alt_text": "Two Well Noted pages fanned out: 'My health snapshot' with fields for conditions, allergies and care team, and a 'Food, water & intake' log with meals, water glasses and caffeine.",
+    "scheduled_at": "2027-01-04T19:00:00",
+    "tile": {
+      "layout": "pages",
+      "kicker": "Well Noted · health snapshot",
+      "headline": "The basics on one page, ready to share",
+      "subline": "Undated symptom and health tracker",
+      "pages": [
+        "print/03.jpg",
+        "print/07.jpg"
+      ]
     },
     "made_by": "claude"
   }
