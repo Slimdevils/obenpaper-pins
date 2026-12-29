@@ -1185,5 +1185,16 @@
     "image": "a-2026-12-28-travel-pair.png",
     "media": "image",
     "posted_at": "2026-12-28T19:20:57+01:00"
+  },
+  {
+    "pin": "A-2026-12-29-well-dressed",
+    "product": "Well Dressed",
+    "link": "https://www.etsy.com/listing/4527188846",
+    "pinterest_pin_id": "1119003838705949161",
+    "scheduled_at": "2026-12-29T12:00:00",
+    "image": "a-2026-12-29-well-dressed.png",
+    "media": "video",
+    "video": "a-2026-12-29-well-dressed.mp4",
+    "posted_at": "2026-12-29T12:22:57+01:00"
   }
 ]
